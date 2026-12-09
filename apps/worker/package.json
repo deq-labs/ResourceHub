@@ -14,7 +14,7 @@
   },
   "devDependencies": {
     "@resourcehub/config": "workspace:*",
-    "@swc/core": "^1.16.22",
+    "@swc/core": "^1.16.30",
     "@testcontainers/postgresql": "^11.14.0",
     "@testcontainers/redis": "^11.14.0",
     "@types/node": "^22.20.5",
@@ -32,7 +32,7 @@
     "@resourcehub/integrations": "workspace:*",
     "bullmq": "^5.81.5",
     "ioredis": "^5.11.1",
-    "nodemailer": "^10.4.0",
+    "nodemailer": "^10.6.3",
     "zod": "^4.6.7"
   },
   "files": [
